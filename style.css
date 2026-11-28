@@ -376,3 +376,20 @@ padding: 10px 20px;
 .f1{
     padding-top: 20px;
 }
+.ff{
+    display: none;
+}
+@media(max-width:500px){
+.ff{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    padding-top: 50px;
+}
+.f{
+    display: none;
+}
+.pp{
+    display: none;
+}
+}
