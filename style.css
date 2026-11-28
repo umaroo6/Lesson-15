@@ -370,6 +370,8 @@ padding: 10px 20px;
     padding-top: 100px;
     display: flex;
     justify-content: space-between;
+    padding-bottom: 50px;
+    background-color: #F9FFF6;
 }
 .f1{
     padding-top: 20px;
