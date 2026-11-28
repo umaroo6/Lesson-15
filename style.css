@@ -2,6 +2,7 @@ body{
     max-width: 1440px;
     margin: auto;
     padding: 0;
+    font-family: "DM Sans", sans-serif;
 }
 header{
   
@@ -142,4 +143,225 @@ display: flex;
 .p2{
     font-size: 14px;
     font-weight: 400;
+}
+.sec2_p1{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 0 !important;
+}
+.sec2_p2{
+background-color: #F0FEEB;
+ padding: 30px 100px;
+   border-radius: 10px;
+}
+.sec2_p21{
+    background-color: #E6F3F5;
+    background-image: url('./115\ 2.png');
+    padding: 30px 100px;
+      border-radius: 10px;
+      
+}
+.sec2_p22{
+    background-color: #EAEEFA;
+    padding: 30px 100px;
+      border-radius: 10px;
+}
+.sec2_p23{
+    background-color: #F9EEF3;
+    padding: 30px 100px ;
+      border-radius: 10px;
+      
+}
+.sec2_p24{
+    background-color: #F3F7D9;
+    padding: 30px 100px;
+    border-radius: 10px;
+}
+.sec2_p25{
+background-color: #F0FEEB;
+ padding: 15px 30px;
+}
+.sec2_p3 button{
+    padding: 15px 30px;
+    background-color: #8BAC3E;
+    display: flex;
+    align-items: center;
+    border: none;
+    border-radius: 20px;
+    gap: 10px;
+    color: white;
+
+}
+.sec2_p3{
+    padding-top: 30px;
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    
+}
+
+@media(max-width:500px){
+    
+    .sec2_p2{
+        display: none;
+    }
+     .sec2_p21{
+        display: none;
+    }
+     .sec2_p24{
+        display: none;
+    }
+     .sec2_p3{
+        display: none;
+    }
+    .sec2_p1{
+       max-width: 100%;
+       display: flex;
+      padding: 0;
+     
+    }
+    .sec2_p22{
+    padding: 0;
+   padding-left: 30px;
+   padding-right: 70px;
+   padding-top: 10px;
+   padding-bottom: 10px;
+    }
+    .sec2_p23{
+       padding: 0;
+       padding: 10px 50px;
+    }
+    .sec2_p25{
+padding: 10px 20px;
+}
+}
+
+.pp1{
+    font-size: 26px;
+    font-weight: 500;
+}
+.pp2{
+    font-size: 18px;
+    font-weight: 500;
+    color: #8BAC3E;
+}
+.sec3_p1{
+    display: flex;
+    justify-content: space-between;
+   
+}
+.sec3_p11{
+    background-color: #E6F3F5;
+    padding-top: 30px;
+  padding-bottom: 40px;
+    padding-left: 20px;
+    padding-right: 160px;
+    border-radius: 10px;
+     box-shadow: 0 0 10px rgb(209, 208, 208);
+}
+.sec3_p12{
+    background-color: #E6F3F5;
+    padding-top: 30px;
+   padding-bottom: 40px;
+    padding-left: 20px;
+    padding-right: 180px;
+      border-radius: 10px;
+       box-shadow: 0 0 10px rgb(209, 208, 208);
+}
+.sec3_p13{
+    background-color: #EAEEFA;
+    padding-top: 30px;
+   padding-bottom: 40px;
+    padding-left: 20px;
+    padding-right: 160px;
+      border-radius: 10px;
+       box-shadow: 0 0 10px rgb(209, 208, 208);
+
+}
+.sec3_p14{
+    background-color: #F9EEF3;
+    padding-top: 30px;
+    padding-bottom: 40px;
+    padding-left: 20px;
+    padding-right: 160px;
+      border-radius: 10px;
+       box-shadow: 0 0 10px rgb(209, 208, 208);
+}
+.sec3_p2{
+      display: flex;
+    justify-content: space-between;
+   
+}
+.sec3{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+   
+}
+
+.sec3_p21{
+    background-color: #F0FEEB;
+    padding-top: 30px;
+  padding-bottom: 40px;
+    padding-left: 20px;
+    padding-right: 135px;
+    border-radius: 10px;
+     box-shadow: 0 0 10px rgb(209, 208, 208);
+}
+.sec3_p22{
+    background-color: #F3F7DB;
+    background-image: url('./background\ \(2\).png');
+    padding-top: 30px;
+   padding-bottom: 40px;
+   padding-left: 20px;
+   padding-right: 135px;
+      border-radius: 10px;
+       box-shadow: 0 0 10px rgb(209, 208, 208);
+}
+.sec3_p23{
+    background-color: #F3F7DB;
+     background-image: url('./background\ \(2\).png');
+    padding-top: 30px;
+   padding-bottom: 40px;
+    padding-left: 20px;
+   padding-right: 100px;
+      border-radius: 10px;
+       box-shadow: 0 0 10px rgb(209, 208, 208);
+
+}
+.sec3_p24{
+    background-color: #EAEEFA;
+    padding-top: 30px;
+    padding-bottom: 40px;
+   padding-left: 20px;
+   padding-right: 155px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgb(209, 208, 208);
+}
+.sec3 button{
+    padding: 20px 20px;
+    background-color: #8BAC3E;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 25px;
+    max-width: 20%;
+    margin-left: 580px;
+    border: none;
+}
+@media(max-width:500px){
+.sec3_p1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.sec3_p2{
+    display: none;
+}
+.sec3{
+    padding-top: 100px;
+}
+.sec3 button{
+    display: none;
+}
 }
