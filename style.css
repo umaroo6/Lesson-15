@@ -365,3 +365,12 @@ padding: 10px 20px;
     display: none;
 }
 }
+
+.f{
+    padding-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+.f1{
+    padding-top: 20px;
+}
